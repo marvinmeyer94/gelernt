@@ -1,0 +1,32 @@
+<!-- Generator: Adobe Illustrator 19.2.1, SVG Export Plug-In  -->
+<svg version="1.1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+	 x="0px" y="0px" width="278px" height="214px" viewBox="0 0 278 214" style="enable-background:new 0 0 278 214;"
+	 xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#7C7C7C;}
+	.st1{fill:#C8E6E8;}
+	.st2{opacity:0.2;fill:#EAEAEA;}
+	.st3{fill:#EFEFD5;}
+	.st4{fill:#686868;}
+</style>
+<defs>
+</defs>
+<g id="Spiegel_x2C__Neonröhre_1_">
+	<g>
+		<rect y="41" class="st0" width="278" height="173"/>
+		<rect x="11" y="48" class="st1" width="256" height="159"/>
+		<polyline class="st2" points="267,48 267,207 11,207 		"/>
+	</g>
+	<g>
+		<g>
+			<path class="st3" d="M134,0H26c-3.9,0-7,3.1-7,7v4c0,3.9,3.1,7,7,7h108V0z"/>
+			<path class="st4" d="M26.2,18c-3.9,0-7.2-3.1-7.2-7V7c0-3.9,3.1-7,7-7"/>
+		</g>
+		<g>
+			<path class="st3" d="M134,0h108c3.9,0,7,3.1,7,7v4c0,3.9-3.1,7-7,7H134V0z"/>
+			<path class="st4" d="M241.8,18c3.9,0,7.2-3.1,7.2-7V7c0-3.9-3.1-7-7-7"/>
+		</g>
+	</g>
+</g>
+</svg>

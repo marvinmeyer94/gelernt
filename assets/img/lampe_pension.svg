@@ -1,0 +1,24 @@
+<!-- Generator: Adobe Illustrator 19.2.1, SVG Export Plug-In  -->
+<svg version="1.1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+	 x="0px" y="0px" width="365px" height="203px" viewBox="0 0 365 203" style="enable-background:new 0 0 365 203;"
+	 xml:space="preserve">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:#DBD6A5;}
+	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#ADB0B4;}
+	.st2{fill:none;stroke:#505051;stroke-miterlimit:10;}
+</style>
+<defs>
+</defs>
+<g id="Lampe_decke_1_">
+	<g>
+		<path class="st0" d="M349,191.7c0,5.7-5.9,10.3-13.2,11.3H25.2c-7.3-1-13.2-5.6-13.2-11.3v-0.4c0-5.7,5.9-10.3,13.2-10.3h310.5
+			c7.3,0,13.2,4.6,13.2,10.3V191.7z"/>
+		<path class="st1" d="M365,187c0,2.8-2.2,5-5,5H5c-2.8,0-5-2.2-5-5v-9c0-2.8,2.2-5,5-5h355c2.8,0,5,2.2,5,5V187z"/>
+	</g>
+	<g>
+		<line class="st2" x1="69.5" y1="0" x2="69.5" y2="173"/>
+		<line class="st2" x1="296.5" y1="0" x2="296.5" y2="173"/>
+	</g>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<!-- Generator: Adobe Illustrator 19.2.1, SVG Export Plug-In  -->
+<svg version="1.1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+	 x="0px" y="0px" width="175.3px" height="804.4px" viewBox="0 0 175.3 804.4" style="enable-background:new 0 0 175.3 804.4;"
+	 xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#1E1E1E;stroke-miterlimit:10;}
+	.st1{fill:url(#SVGID_1_);}
+	.st2{fill:#ECE5BD;}
+	.st3{fill:url(#SVGID_2_);}
+</style>
+<defs>
+</defs>
+<g>
+	<path class="st0" d="M91.9,143.1c0,0-45.7,116.2,0,244.5c45.7,128.2,19.4,384,0,416.6"/>
+	<radialGradient id="SVGID_1_" cx="87.6743" cy="76.5783" r="82.3135" gradientUnits="userSpaceOnUse">
+		<stop  offset="0" style="stop-color:#ECE5BD;stop-opacity:0.6"/>
+		<stop  offset="1" style="stop-color:#ECE5BD"/>
+	</radialGradient>
+	<path class="st1" d="M175.3,60.8c0,48.4-39.3,92.3-87.7,92.3C39.3,153.2,0,109.3,0,60.8C0,12.4,39.3,0,87.7,0
+		C136.1,0,175.3,12.4,175.3,60.8z"/>
+	<polygon class="st2" points="87.8,148.1 82.8,158.4 92.6,158.4 	"/>
+</g>
+</svg>

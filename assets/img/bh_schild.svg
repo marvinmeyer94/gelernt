@@ -1,0 +1,31 @@
+<!-- Generator: Adobe Illustrator 19.2.1, SVG Export Plug-In  -->
+<svg version="1.1"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+	 x="0px" y="0px" width="92.2px" height="334.3px" viewBox="0 0 92.2 334.3" style="enable-background:new 0 0 92.2 334.3;"
+	 xml:space="preserve">
+<style type="text/css">
+	.st0{opacity:0.3;fill:#768267;}
+	.st1{fill:#A5A5A4;}
+	.st2{fill:#DBD863;}
+	.st3{fill:#5FAA52;}
+	.st4{fill:#5FAA52;stroke:#5FAA52;stroke-width:3;stroke-miterlimit:10;}
+</style>
+<defs>
+</defs>
+<g id="bushalte_1_">
+	
+		<ellipse transform="matrix(0.9992 -4.110256e-02 4.110256e-02 0.9992 -13.4311 2.6442)" class="st0" cx="57.6" cy="328" rx="33.7" ry="6.2"/>
+	<path class="st1" d="M62.3,326.2c0.1,2.9-1.8,5.4-4.2,5.5l-0.2,0c-2.4,0.1-4.5-2.2-4.6-5.1L40.1,5.5C40,2.6,41.8,0.1,44.3,0l0.2,0
+		c2.4-0.1,4.5,2.2,4.6,5.1L62.3,326.2z"/>
+	<g>
+		
+			<ellipse transform="matrix(0.9992 -4.109804e-02 4.109804e-02 0.9992 -2.2226 1.9416)" class="st2" cx="46.1" cy="55" rx="46.1" ry="47.4"/>
+		
+			<ellipse transform="matrix(0.9992 -4.109802e-02 4.109802e-02 0.9992 -2.2226 1.9416)" class="st3" cx="46.1" cy="55" rx="41.2" ry="42.4"/>
+		
+			<ellipse transform="matrix(0.9992 -4.110135e-02 4.110135e-02 0.9992 -2.2228 1.9417)" class="st2" cx="46.1" cy="55" rx="30.7" ry="31.6"/>
+	</g>
+	<polygon class="st4" points="52,39.2 52.5,53.2 39.6,53.7 39,39.8 36,39.9 37.3,71.9 40.3,71.7 39.7,57.7 52.7,57.2 53.3,71.2 
+		56.3,71.1 55,39.1 	"/>
+</g>
+</svg>

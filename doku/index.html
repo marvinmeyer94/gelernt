@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Making-of · Gelernt ist gelernt?</title>
+  <meta name="description" content="Dokumentation zum Scrollytelling „Gelernt ist gelernt?“: Idee, Storyboard, Werkstattfotos und der Relaunch 2026.">
+  <meta name="theme-color" content="#faf3ee">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 40'%3E%3Cpath d='M16 2C8 2 3 8 3 15c0 9 8 16 13 18 5-2 13-9 13-18C29 8 24 2 16 2z' fill='%23cf5552'/%3E%3Cpath d='M14 33h4l1 3h-6z' fill='%23a43a3b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="doku.css?v=1">
+  <script>try { var l = localStorage.getItem('gig-lang'); if (l) { document.documentElement.dataset.lang = l; document.documentElement.lang = l; } } catch (e) { }</script>
+</head>
+<body>
+  <header class="top">
+    <a class="back" href="../index.html">
+      <svg viewBox="0 0 32 40" aria-hidden="true"><path d="M16 2C8 2 3 8 3 15c0 9 8 16 13 18 5-2 13-9 13-18C29 8 24 2 16 2z"/><path d="M14 33h4l1 3h-6z" opacity=".7"/></svg>
+      <span><span lang="de">Zur Geschichte</span><span lang="en">Back to the story</span></span>
+    </a>
+    <nav class="toc" aria-label="Inhalt">
+      <a href="#idee"><span lang="de">Idee</span><span lang="en">Idea</span></a>
+      <a href="#prozess"><span lang="de">Prozess</span><span lang="en">Process</span></a>
+      <a href="#storyboard">Storyboard</a>
+      <a href="#werkstatt"><span lang="de">Werkstatt</span><span lang="en">Studio</span></a>
+      <a href="#relaunch">2026</a>
+    </nav>
+    <button class="lang" id="langBtn" aria-label="Sprache wechseln / switch language"><span lang="de">EN</span><span lang="en">DE</span></button>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="kicker">Making-of · HTW Motiondesign · 2016 / 2026</p>
+        <h1><span lang="de">Wie ein Ballon ein Leben erzählt</span><span lang="en">How a balloon tells a life</span></h1>
+        <p class="lead">
+          <span lang="de">„Gelernt ist gelernt?“ entstand im Winter 2015/16 als Scrollytelling über Lernen, Verlernen und Demenz. Hier steht, wie aus einer Kursaufgabe, ein paar Bögen Papier und einer Adobe-Edge-Zeitleiste die Geschichte wurde – und warum wir sie 2026 neu gebaut haben.</span>
+          <span lang="en">“Learned is learned?” was made in winter 2015/16 as a scrollytelling piece about learning, unlearning and dementia. This page shows how a course brief, a stack of paper and an Adobe Edge timeline turned into the story – and why we rebuilt it in 2026.</span>
+        </p>
+      </div>
+      <div class="hero-balloon" aria-hidden="true">
+        <svg viewBox="0 0 120 300"><defs><radialGradient id="hb" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#f08a84"/><stop offset=".55" stop-color="#cf5552"/><stop offset="1" stop-color="#9c3537"/></radialGradient></defs>
+          <path class="hb-string" d="M60 132 C 52 170, 70 205, 58 240 S 62 285, 60 300" fill="none" stroke="#5b4f4b" stroke-width="1.6"/>
+          <path d="M60 4 C 26 4 8 32 8 62 c0 36 30 62 52 70 c22-8 52-34 52-70 C112 32 94 4 60 4z" fill="url(#hb)"/>
+          <path d="M54 131 h12 l3 7 h-18z" fill="#9c3537"/>
+          <ellipse cx="38" cy="36" rx="10" ry="16" fill="#fff" opacity=".35" transform="rotate(-25 38 36)"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Original-Video -->
+    <section class="film">
+      <figure class="video-card">
+        <video id="origVideo" src="video/original-2016.mp4" poster="img/illu_343.jpg" controls playsinline preload="metadata"></video>
+        <figcaption>
+          <b><span lang="de">Das Original von 2016</span><span lang="en">The 2016 original</span></b>
+          <span lang="de">Abgefilmt vom Bildschirm – gebaut mit Adobe Edge Animate und Muse, nur im Querformat. Beide Programme gibt es heute nicht mehr, die Seite läuft in aktuellen Browsern nicht mehr.</span>
+          <span lang="en">Filmed off the screen – built with Adobe Edge Animate and Muse, landscape only. Both tools have since been discontinued and the site no longer runs in current browsers.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Idee -->
+    <section id="idee" class="block">
+      <h2 class="sec"><span class="num">01</span><span lang="de">Die Idee</span><span lang="en">The idea</span></h2>
+      <div class="cols">
+        <div class="prose">
+          <p><span lang="de">Das Kursthema lautete <b>„Code“</b>. Unser Thema darin: <b>Demenz</b> – wie das Gehirn ein Leben lang lernt und was passiert, wenn es wieder verlernt.</span><span lang="en">The course theme was <b>“Code”</b>. Our topic within it: <b>dementia</b> – how the brain learns throughout life, and what happens when it unlearns.</span></p>
+          <p><span lang="de">Statt Diagrammen wollten wir ein Bild, das jede*r sofort versteht: einen roten Luftballon. Jeder neue Gedanke bläst ihn ein Stück weiter auf. Eine Hand hält ihn an der Schnur, bis er sich losreißt und sein eigenes Leben führt. Am Ende verliert er Luft – und wird wieder an die Hand genommen.</span><span lang="en">Instead of charts we wanted an image anyone gets at once: a red balloon. Every new thought inflates it a little more. A hand holds it on a string until it breaks free and lives its own life. In the end it loses air – and is taken by the hand again.</span></p>
+        </div>
+        <ul class="meta">
+          <li><span class="m-k" lang="de">Aufblasen</span><span class="m-k" lang="en">Inflating</span><span class="m-v" lang="de">Lernen – Hören, Sprechen, Freunde, Schule, Liebe</span><span class="m-v" lang="en">Learning – hearing, speaking, friends, school, love</span></li>
+          <li><span class="m-k" lang="de">Die Hand</span><span class="m-k" lang="en">The hand</span><span class="m-v" lang="de">Eltern, die loslassen – später Angehörige und Pflege, die wieder festhalten</span><span class="m-v" lang="en">Parents letting go – later family and carers holding on again</span></li>
+          <li><span class="m-k" lang="de">Schrumpeln</span><span class="m-k" lang="en">Shrivelling</span><span class="m-v" lang="de">Verlernen – Namen, Wege, Wörter</span><span class="m-v" lang="en">Unlearning – names, ways, words</span></li>
+          <li><span class="m-k" lang="de">Die Gags</span><span class="m-k" lang="en">The gags</span><span class="m-v" lang="de">Ein schweres Thema, leicht erzählt: Schnurrbart, Pubertätspickel, Spaghetti-Knoten</span><span class="m-v" lang="en">A heavy topic told lightly: moustache, teenage spots, spaghetti knot</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Prozess -->
+    <section id="prozess" class="block">
+      <h2 class="sec"><span class="num">02</span><span lang="de">Der Prozess</span><span lang="en">The process</span></h2>
+      <ol class="timeline">
+        <li>
+          <time lang="de">Wintersemester 2015/16</time><time lang="en">Winter semester 2015/16</time>
+          <h3><span lang="de">Recherche</span><span lang="en">Research</span></h3>
+          <p><span lang="de">Wie Kinder hören, sehen, sprechen und Freundschaften schließen lernen – und wie Alzheimer in drei Stadien verläuft. Daraus wurden die Infotexte der Seite.</span><span lang="en">How children learn to hear, see, speak and make friends – and how Alzheimer’s progresses in three stages. These became the site’s info texts.</span></p>
+        </li>
+        <li>
+          <h3><span lang="de">Szenenliste</span><span lang="en">Scene list</span></h3>
+          <p><span lang="de">Ein Leben in Stationen: Geburt, Kindergarten, Schule … bis zum Abschied. Jede Station bekam eine Lernerfahrung und einen Gag.</span><span lang="en">A life in stations: birth, kindergarten, school … to the farewell. Each station got one learning experience and one gag.</span></p>
+          <button class="thumb" data-src="img/fotos/img_6992.jpg" data-cap-de="Szenenliste auf dem Whiteboard" data-cap-en="Scene list on the whiteboard"><img src="img/fotos/img_6992.jpg" alt="" loading="lazy"></button>
+        </li>
+        <li>
+          <time lang="de">10. &amp; 23. Januar 2016</time><time lang="en">10 &amp; 23 January 2016</time>
+          <h3>Storyboard</h3>
+          <p><span lang="de">Zwei Runden mit Bleistift auf A4: 35 Skizzen, vom ersten „Pscht“ im Kreißsaal bis zum Grab.</span><span lang="en">Two rounds in pencil on A4: 35 sketches, from the first “shh” in the delivery room to the grave.</span></p>
+        </li>
+        <li>
+          <h3>Illustration</h3>
+          <p><span lang="de">Alle Räume, Figuren und Requisiten als flache Vektorgrafiken in Illustrator – rund 240 Einzelteile, damit sich jedes bewegen lässt.</span><span lang="en">Every room, figure and prop drawn as flat vectors in Illustrator – around 240 separate parts so each one can move.</span></p>
+          <div class="illus">
+            <button class="thumb" data-src="img/illu_315.jpg" data-cap-de="Straßenszene" data-cap-en="Street scene"><img src="img/illu_315.jpg" alt="" loading="lazy"></button>
+            <button class="thumb" data-src="img/illu_343.jpg" data-cap-de="Erste eigene Wohnung" data-cap-en="First own flat"><img src="img/illu_343.jpg" alt="" loading="lazy"></button>
+            <button class="thumb" data-src="img/illu_332.jpg" data-cap-de="Abschied" data-cap-en="Farewell"><img src="img/illu_332.jpg" alt="" loading="lazy"></button>
+          </div>
+        </li>
+        <li>
+          <time lang="de">Januar – Februar 2016</time><time lang="en">January – February 2016</time>
+          <h3><span lang="de">Animation in Edge Animate</span><span lang="en">Animation in Edge Animate</span></h3>
+          <p><span lang="de">Eine einzige Zeitleiste von knapp vier Minuten, in Muse an die Scrollposition gekoppelt. Wer scrollt, spult das Leben vor und zurück.</span><span lang="en">One single timeline of almost four minutes, tied to the scroll position in Muse. Scrolling fast-forwards and rewinds a life.</span></p>
+          <figure class="video-card small">
+            <video src="video/edge-timeline.mp4" poster="img/edge-timeline-poster.jpg" controls playsinline preload="none" muted></video>
+            <figcaption><span lang="de">Bildschirmaufnahme aus Edge Animate</span><span lang="en">Screen recording from Edge Animate</span></figcaption>
+          </figure>
+          <button class="thumb wide" data-src="img/edge-animate.jpg" data-cap-de="Arbeitsstand in Edge Animate, 11. Februar 2016" data-cap-en="Work in progress in Edge Animate, 11 February 2016"><img src="img/edge-animate.jpg" alt="" loading="lazy"></button>
+        </li>
+        <li>
+          <time lang="de">Februar 2016</time><time lang="en">February 2016</time>
+          <h3><span lang="de">Abschlusspräsentation</span><span lang="en">Final presentation</span></h3>
+          <p><span lang="de">Präsentiert im Kurs von Jan Marius Bansche an der HTW.</span><span lang="en">Presented in Jan Marius Bansche’s course at HTW.</span></p>
+        </li>
+        <li class="now">
+          <time>2026</time>
+          <h3><span lang="de">Relaunch</span><span lang="en">Relaunch</span></h3>
+          <p><span lang="de">Neu gebaut mit offenen Webstandards – mehr dazu <a href="#relaunch">unten</a>.</span><span lang="en">Rebuilt with open web standards – more <a href="#relaunch">below</a>.</span></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Storyboard -->
+    <section id="storyboard" class="block">
+      <h2 class="sec"><span class="num">03</span>Storyboard</h2>
+      <p class="sec-lead"><span lang="de">35 Bleistiftskizzen in zwei Runden. Antippen zum Vergrößern, mit Pfeiltasten oder Wischen blättern.</span><span lang="en">35 pencil sketches in two rounds. Tap to enlarge, browse with arrow keys or swipe.</span></p>
+      <div class="sb-round"><span class="pill" lang="de">Runde 1 · 10. Januar 2016</span><span class="pill" lang="en">Round 1 · 10 January 2016</span></div>
+      <div class="sb-grid" id="sb1"></div>
+      <div class="sb-round"><span class="pill" lang="de">Runde 2 · 23. Januar 2016</span><span class="pill" lang="en">Round 2 · 23 January 2016</span></div>
+      <div class="sb-grid" id="sb2"></div>
+    </section>
+
+    <!-- Werkstatt -->
+    <section id="werkstatt" class="block">
+      <h2 class="sec"><span class="num">04</span><span lang="de">Werkstatt</span><span lang="en">Studio</span></h2>
+      <p class="sec-lead"><span lang="de">Lange Tage im Uni-Raum: skizzieren, zeichnen, animieren – und zwischendurch anstoßen.</span><span lang="en">Long days in the uni studio: sketching, drawing, animating – and the occasional toast.</span></p>
+      <div class="masonry" id="fotos"></div>
+    </section>
+
+    <!-- Relaunch -->
+    <section id="relaunch" class="block">
+      <h2 class="sec"><span class="num">05</span><span lang="de">Von 2016 nach 2026</span><span lang="en">From 2016 to 2026</span></h2>
+      <div class="stats">
+        <div><b>23</b><span lang="de">Szenen</span><span lang="en">scenes</span></div>
+        <div><b>260+</b><span lang="de">bewegte Teile</span><span lang="en">moving parts</span></div>
+        <div><b>37</b><span lang="de">Easter Eggs</span><span lang="en">easter eggs</span></div>
+        <div><b>2</b><span lang="de">Sprachen</span><span lang="en">languages</span></div>
+      </div>
+      <div class="compare">
+        <div class="col then">
+          <h3>2016</h3>
+          <ul>
+            <li><span lang="de">Adobe Edge Animate + Muse</span><span lang="en">Adobe Edge Animate + Muse</span></li>
+            <li><span lang="de">Nur Querformat, nur Desktop</span><span lang="en">Landscape only, desktop only</span></li>
+            <li><span lang="de">Infoebene oben rechts</span><span lang="en">Info layer in the top right</span></li>
+            <li><span lang="de">Scrollen spult die Zeitleiste</span><span lang="en">Scrolling scrubs the timeline</span></li>
+          </ul>
+        </div>
+        <div class="col now">
+          <h3>2026</h3>
+          <ul>
+            <li><span lang="de">HTML, CSS und JavaScript – ohne Plug-ins, ohne Build</span><span lang="en">HTML, CSS and JavaScript – no plug-ins, no build step</span></li>
+            <li><span lang="de">Auch im Hochformat auf dem Handy</span><span lang="en">Works in portrait on phones too</span></li>
+            <li><span lang="de">Wissensleiste mit „Im Leben“-Zeile und geprüften Quellen (Stand 2026)</span><span lang="en">Knowledge panel with an “in real life” line and checked sources (as of 2026)</span></li>
+            <li><span lang="de">Die Original-Bewegungen wurden aus der Edge-Datei ausgelesen und Bild für Bild übernommen; an jedem Kapitel hält das Scrollen kurz an</span><span lang="en">The original motion was read out of the Edge file and carried over frame by frame; scrolling pauses briefly at every chapter</span></li>
+            <li><span lang="de">Ballon mit Federphysik, reagiert auf Maus und Finger; Mikroanimationen, Ton, Easter Eggs</span><span lang="en">Balloon with spring physics that reacts to mouse and touch; micro-animations, sound, easter eggs</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credits -->
+    <section class="credits block">
+      <div class="credit-grid">
+        <div><span class="m-k" lang="de">Idee, Illustration, Animation</span><span class="m-k" lang="en">Concept, illustration, animation</span><p>Marvin Meyer<br>Henning Bauschulte<br>Samuel Weber</p></div>
+        <div><span class="m-k" lang="de">Betreuung</span><span class="m-k" lang="en">Supervision</span><p>Jan Marius Bansche</p></div>
+        <div><span class="m-k" lang="de">Rahmen</span><span class="m-k" lang="en">Context</span><p><span lang="de">Kurs Motiondesign, HTW<br>Wintersemester 2015/16</span><span lang="en">Motion design course, HTW<br>Winter semester 2015/16</span></p></div>
+        <div><span class="m-k" lang="de">Neu umgesetzt</span><span class="m-k" lang="en">Rebuilt</span><p>2026</p></div>
+      </div>
+      <a class="btn" href="../index.html"><span lang="de">Die Geschichte erleben</span><span lang="en">Experience the story</span> <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <dialog id="lightbox" aria-label="Bild">
+    <button class="lb-close" aria-label="Schließen">×</button>
+    <button class="lb-nav prev" aria-label="Zurück">‹</button>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <button class="lb-nav next" aria-label="Weiter">›</button>
+  </dialog>
+
+  <script src="doku.js?v=1"></script>
+</body>
+</html>
